@@ -15,6 +15,8 @@
 - Align the web manifest colors and the VS Code window colors on the theme color
 - Change the theme color to `#ca522a`, in the page, the web app manifest and the editor colors
 - Keep a single web app manifest, the PWA plugin no longer generates a second one
+- Update dependencies and pnpm, and override `glob` and `minimatch` to fix the advisories coming from `workbox-build`
+- Turn off the `vitest/padding-around-*` lint rules to keep tests free of blank lines
 
 ## [2.0.1] - 2026-11-13
 
